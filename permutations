@@ -1,0 +1,10 @@
+def perm(nums, i=0):
+    if i == len(nums):
+        print(nums) 
+        return
+    for j in range(i, len(nums)):
+        nums[i], nums[j] = nums[j], nums[i]
+        perm(nums, i + 1)
+        nums[i], nums[j] = nums[j], nums[i]
+nums = [1, 2, 3]
+perm(nums)
